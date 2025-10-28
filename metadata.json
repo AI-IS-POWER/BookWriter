@@ -1,0 +1,5 @@
+{
+  "name": "AI Book Weaver",
+  "description": "Generate a complete book from a single idea. Provide a topic, and our AI will craft a title, outline chapters, and write the entire book for you, chapter by chapter.",
+  "requestFramePermissions": []
+}
